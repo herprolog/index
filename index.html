@@ -1,264 +1,305 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="herprologが制作・公開しているWebサイト、学習教材、ツール、ゲームなどの一覧です。">
+  <title>herprolog | 制作物一覧</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <main>
-    <section class="section works-section" id="works">
-      <div class="section-heading">
-        <div>
-          <h2>制作物<span class="heading-period">.</span></h2>
-        </div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="./">herprolog</a>
+
+    <nav class="header-nav">
+      <a href="#algorithm">アルゴリズム学習</a>
+      <a href="#web-learning">Web学習</a>
+      <a href="#tools">雑務ツール</a>
+      <a href="#games">ゲーム</a>
+      <a href="#kumarism">Kumarism</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <div class="page-heading">
+    <h1>制作物一覧</h1>
+    <p>公開しているWebサイト・教材・ツール・ゲームなどを掲載しています。</p>
+  </div>
+
+
+  <!-- アルゴリズム学習 -->
+  <section class="content-section" id="algorithm">
+    <div class="section-heading">
+      <span class="section-number">01</span>
+      <div>
+        <h2>アルゴリズム学習</h2>
+        <p>アルゴリズムや計算問題について、仕組みや実装方法を解説する教材です。</p>
       </div>
+    </div>
 
-      <div class="work-category">
-        <div class="category-heading">
-          <h3>Web Tools</h3>
-          <span>WEB APPLICATIONS</span>
+    <div class="item-grid">
+
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">学習教材</span>
         </div>
-
-        <div class="work-grid">
-          <a class="work-card" href="https://herprolog.github.io/Maximum-Bipartite-Matching/" target="_blank" rel="noopener noreferrer">
-            <div class="work-card-top">
-              <span class="work-type">ALGORITHM</span>
-              <span class="work-arrow">↗</span>
-            </div>
-            <div class="work-visual visual-matching">
-              <div class="matching-visual">
-                <span></span><span></span><span></span>
-                <i></i><i></i><i></i>
-                <b></b><b></b><b></b>
-              </div>
-            </div>
-            <div class="work-card-content">
-              <h4>最大二部マッチング問題</h4>
-              <p>二部マッチング問題の仕組みと解法を、図や操作を通して解説する教材。</p>
-              <div class="tags"><span>Algorithm</span><span>HTML / CSS / JS</span></div>
-            </div>
-          </a>
-
-          <a class="work-card" href="https://herprolog.github.io/Explanation-of-the-Knapsack-Problem/" target="_blank" rel="noopener noreferrer">
-            <div class="work-card-top">
-              <span class="work-type">ALGORITHM</span>
-              <span class="work-arrow">↗</span>
-            </div>
-            <div class="work-visual visual-knapsack">
-              <div class="knapsack-visual">
-                <div class="bag">KNAPSACK</div>
-                <div class="item item-one">A</div>
-                <div class="item item-two">B</div>
-                <div class="item item-three">C</div>
-              </div>
-            </div>
-            <div class="work-card-content">
-              <h4>ナップサック問題</h4>
-              <p>動的計画法を用いたナップサック問題の考え方を解説する教材。</p>
-              <div class="tags"><span>Algorithm</span><span>Dynamic Programming</span></div>
-            </div>
-          </a>
-
-          <a class="work-card" href="https://herprolog.github.io/N-gram-model-study/" target="_blank" rel="noopener noreferrer">
-            <div class="work-card-top">
-              <span class="work-type">NATURAL LANGUAGE</span>
-              <span class="work-arrow">↗</span>
-            </div>
-            <div class="work-visual visual-ngram">
-              <div class="ngram-visual">
-                <span>私は</span><span>学生</span><span>です</span>
-                <div class="ngram-line"></div>
-                <small>N-GRAM MODEL</small>
-              </div>
-            </div>
-            <div class="work-card-content">
-              <h4>N-gramモデルの学習</h4>
-              <p>文章を単語や文字のまとまりとして扱うN-gramモデルの解説。</p>
-              <div class="tags"><span>Python</span><span>NLP</span></div>
-            </div>
-          </a>
-
-          <a class="work-card" href="https://herprolog.github.io/Website-biginner-textbook/" target="_blank" rel="noopener noreferrer">
-            <div class="work-card-top">
-              <span class="work-type">EDUCATION</span>
-              <span class="work-arrow">↗</span>
-            </div>
-            <div class="work-visual visual-textbook">
-              <div class="book-visual">
-                <span>PROGRAMMING</span>
-                <strong>はじめての<br>プログラミング</strong>
-                <small>BEGINNER'S TEXTBOOK</small>
-              </div>
-            </div>
-            <div class="work-card-content">
-              <h4>プログラミング入門教材</h4>
-              <p>プログラミング未経験者に向けて、基礎から段階的に学べる教材。</p>
-              <div class="tags"><span>Education</span><span>HTML / CSS</span></div>
-            </div>
-          </a>
+        <h3>アルゴリズム学習</h3>
+        <p>さまざまなアルゴリズムについて、考え方や実装を学ぶための教材です。</p>
+        <div class="item-tags">
+          <span>探索・ソート</span>
+          <span>動的計画法</span>
+          <span>グラフ理論</span>
         </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/algorithm-learning/" target="_blank" rel="noopener noreferrer">Webサイトを見る ↗</a>
+          <a href="https://github.com/herprolog/algorithm-learning" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">解説教材</span>
+        </div>
+        <h3>ナップサック問題の解説</h3>
+        <p>ナップサック問題を題材に、問題の考え方や解法を解説しています。</p>
+        <div class="item-tags">
+          <span>動的計画法</span>
+          <span>最適化問題</span>
+        </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/Explanation-of-the-Knapsack-Problem/" target="_blank" rel="noopener noreferrer">Webサイトを見る ↗</a>
+          <a href="https://github.com/herprolog/Explanation-of-the-Knapsack-Problem" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">解説教材</span>
+        </div>
+        <h3>最大二部マッチング問題</h3>
+        <p>二部グラフと最大マッチング問題について解説しています。</p>
+        <div class="item-tags">
+          <span>グラフ理論</span>
+          <span>マッチング</span>
+        </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/Maximum-Bipartite-Matching/" target="_blank" rel="noopener noreferrer">Webサイトを見る ↗</a>
+          <a href="https://github.com/herprolog/Maximum-Bipartite-Matching" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">学習・実験</span>
+        </div>
+        <h3>N-gramモデルの学習</h3>
+        <p>N-gramモデルを用いた自然言語処理の学習・実験に関するリポジトリです。</p>
+        <div class="item-tags">
+          <span>自然言語処理</span>
+          <span>Python</span>
+        </div>
+        <div class="item-links">
+          <a href="https://github.com/herprolog/N-gram-model-study" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- Webサイト初心者向け学習ツール -->
+  <section class="content-section" id="web-learning">
+    <div class="section-heading">
+      <span class="section-number">02</span>
+      <div>
+        <h2>Webサイト初心者向け学習ツール</h2>
+        <p>Webサイト制作やプログラミングを初めて学ぶ人向けの教材です。</p>
       </div>
+    </div>
 
-      <div class="work-category">
-        <div class="category-heading">
-          <h3>Games</h3>
-          <span>INTERACTIVE PROJECTS</span>
+    <div class="item-grid">
+
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">初心者向け教材</span>
         </div>
-
-        <div class="work-grid">
-          <a class="work-card" href="https://herprolog.github.io/trainTimetableGame/" target="_blank" rel="noopener noreferrer">
-            <div class="work-card-top">
-              <span class="work-type">GAME</span>
-              <span class="work-arrow">↗</span>
-            </div>
-            <div class="work-visual visual-train">
-              <div class="train-visual">
-                <div class="rail"></div>
-                <div class="train">
-                  <span></span><span></span>
-                </div>
-                <small>TRAIN TIMETABLE</small>
-              </div>
-            </div>
-            <div class="work-card-content">
-              <h4>列車ダイヤゲーム</h4>
-              <p>列車の運行や時刻を考えながら遊ぶシミュレーションゲーム。</p>
-              <div class="tags"><span>JavaScript</span><span>Game</span></div>
-            </div>
-          </a>
-
-          <a class="work-card" href="https://github.com/herprolog" target="_blank" rel="noopener noreferrer">
-            <div class="work-card-top">
-              <span class="work-type">GAME</span>
-              <span class="work-arrow">↗</span>
-            </div>
-            <div class="work-visual visual-puzzle">
-              <div class="puzzle-visual">
-                <span>2</span><span>4</span><span>8</span><span>16</span>
-              </div>
-            </div>
-            <div class="work-card-content">
-              <h4>数字パズル</h4>
-              <p>数字を組み合わせて目標を目指す、パズルゲームの制作。</p>
-              <div class="tags"><span>Game</span><span>JavaScript</span></div>
-            </div>
-          </a>
+        <h3>Webサイト制作入門</h3>
+        <p>パソコンの基本操作からHTML・CSS・JavaScript、Webサイトの公開まで、段階的に学ぶための教材です。</p>
+        <div class="item-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>GitHub Pages</span>
         </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/Website-biginner-textbook/" target="_blank" rel="noopener noreferrer">Webサイトを見る ↗</a>
+          <a href="https://github.com/herprolog/Website-biginner-textbook" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">解説教材</span>
+        </div>
+        <h3>プログラミング言語とは</h3>
+        <p>プログラミング言語の仕組みや歴史、機械語・アセンブリなどについて解説する教材です。</p>
+        <div class="item-tags">
+          <span>プログラミング</span>
+          <span>コンピュータ</span>
+        </div>
+        <div class="item-links">
+          <a href="https://github.com/herprolog/N-gram-model-study" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- 雑務ツール -->
+  <section class="content-section" id="tools">
+    <div class="section-heading">
+      <span class="section-number">03</span>
+      <div>
+        <h2>雑務ツール</h2>
+        <p>グループ活動や日常の作業を補助するためのWebツールです。</p>
       </div>
-    </section>
+    </div>
 
-    <section class="section learning-section" id="learning">
-      <div class="section-heading">
-        <div>
-          <p class="section-number">02 / LEARNING</p>
-          <h2>学習コンテンツ<span class="heading-period">.</span></h2>
+    <div class="item-grid">
+
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">Webツール</span>
         </div>
-        <p class="section-description">技術や仕組みを理解するための記録。</p>
+        <h3>雑務ツール集</h3>
+        <p>チーム分けなど、グループ活動で発生する作業を簡単に行うためのツールをまとめています。</p>
+        <div class="item-tags">
+          <span>チーム分け</span>
+          <span>作業補助</span>
+        </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/utility-tools/" target="_blank" rel="noopener noreferrer">Webサイトを見る ↗</a>
+          <a href="https://github.com/herprolog/utility-tools" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ゲーム -->
+  <section class="content-section" id="games">
+    <div class="section-heading">
+      <span class="section-number">04</span>
+      <div>
+        <h2>ゲーム</h2>
+        <p>個人で制作しているゲームです。</p>
       </div>
+    </div>
 
-      <div class="learning-list">
-        <a class="learning-item" href="https://herprolog.github.io/Explanation-of-the-Knapsack-Problem/" target="_blank" rel="noopener noreferrer">
-          <span class="learning-index">01</span>
-          <div class="learning-main">
-            <span class="learning-label">ALGORITHM</span>
-            <h3>アルゴリズムを理解する</h3>
-            <p>問題を整理し、計算量や解法の仕組みを考える。</p>
-          </div>
-          <span class="learning-arrow">↗</span>
-        </a>
+    <div class="item-grid">
 
-        <a class="learning-item" href="https://herprolog.github.io/Website-biginner-textbook/" target="_blank" rel="noopener noreferrer">
-          <span class="learning-index">02</span>
-          <div class="learning-main">
-            <span class="learning-label">PROGRAMMING</span>
-            <h3>プログラミングの基礎</h3>
-            <p>コンピュータの仕組みから、プログラムの書き方まで。</p>
-          </div>
-          <span class="learning-arrow">↗</span>
-        </a>
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">シミュレーション</span>
+        </div>
+        <h3>列車ダイヤ運行ゲーム</h3>
+        <p>列車の運行やダイヤを扱うシミュレーションゲームです。</p>
+        <div class="item-tags">
+          <span>鉄道</span>
+          <span>運行管理</span>
+        </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/trainTimetableGame/" target="_blank" rel="noopener noreferrer">Webサイトを見る ↗</a>
+          <a href="https://github.com/herprolog/trainTimetableGame" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
-        <a class="learning-item" href="https://github.com/herprolog" target="_blank" rel="noopener noreferrer">
-          <span class="learning-index">03</span>
-          <div class="learning-main">
-            <span class="learning-label">SYSTEMS</span>
-            <h3>コンピュータの仕組み</h3>
-            <p>コンパイラや低レイヤーの技術について学ぶ。</p>
-          </div>
-          <span class="learning-arrow">↗</span>
-        </a>
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">パズルゲーム</span>
+        </div>
+        <h3>2048</h3>
+        <p>数字をスライドさせ、同じ数字を合成していくパズルゲームです。</p>
+        <div class="item-tags">
+          <span>パズル</span>
+          <span>数字</span>
+        </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/2048/" target="_blank" rel="noopener noreferrer">Webサイトを見る ↗</a>
+          <a href="https://github.com/herprolog/2048" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">対戦ゲーム</span>
+        </div>
+        <h3>Color Frontier</h3>
+        <p>色を使った陣取りをテーマにしたゲームです。</p>
+        <div class="item-tags">
+          <span>陣取り</span>
+          <span>戦略</span>
+        </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/ColorFrontier/" target="_blank" rel="noopener noreferrer">Webサイトを見る ↗</a>
+          <a href="https://github.com/herprolog/ColorFrontier" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- Kumarism -->
+  <section class="content-section" id="kumarism">
+    <div class="section-heading">
+      <span class="section-number">05</span>
+      <div>
+        <h2>Kumarism</h2>
+        <p>熊本大学の学生による、熊本の魅力を発信する活動です。</p>
       </div>
-    </section>
+    </div>
 
-    <section class="section about-section" id="about">
-      <div class="section-heading">
-        <div>
-          <p class="section-number">03 / ABOUT</p>
-          <h2>About me<span class="heading-period">.</span></h2>
-        </div>
-      </div>
+    <div class="item-grid">
 
-      <div class="about-content">
-        <div class="about-intro">
-          <p class="about-lead">興味を持ったことを、<br>実際に手を動かして確かめる。</p>
-          <p class="about-description">
-            プログラミングやアルゴリズム、コンピュータの仕組みに興味があります。
-            学習した内容を自分なりに整理して公開したり、Webアプリやゲームとして形にしたりしています。
-          </p>
+      <article class="item-card">
+        <div class="item-card-top">
+          <span class="item-type">学生団体・Webメディア</span>
         </div>
+        <h3>Kumarism</h3>
+        <p>熊本の飲食店や観光地などを取材し、記事を通じて熊本の魅力を発信しています。</p>
+        <div class="item-tags">
+          <span>熊本</span>
+          <span>取材</span>
+          <span>記事制作</span>
+          <span>Web運営</span>
+        </div>
+        <div class="item-links">
+          <a href="https://kumarism.jp/" target="_blank" rel="noopener noreferrer">公式サイトを見る ↗</a>
+          <a href="https://kumarism.jp/profile/" target="_blank" rel="noopener noreferrer">団体紹介 ↗</a>
+        </div>
+      </article>
 
-        <div class="about-details">
-          <div class="detail-row">
-            <span>NAME</span>
-            <p>Hiroto Hotta</p>
-          </div>
-          <div class="detail-row">
-            <span>UNIVERSITY</span>
-            <p>熊本大学 工学部</p>
-          </div>
-          <div class="detail-row">
-            <span>INTERESTS</span>
-            <p>Programming / Algorithm / Game Development</p>
-          </div>
-          <div class="detail-row">
-            <span>SKILLS</span>
-            <p>C / Python / JavaScript / HTML / CSS / Verilog HDL</p>
-          </div>
-        </div>
-      </div>
+    </div>
+  </section>
 
-      <div class="activity-block">
-        <p class="section-number">ACTIVITIES</p>
-        <div class="activity-row">
-          <div>
-            <h3>Kumarism</h3>
-            <p>熊本の魅力を発信する学生団体。Webサイトの運営や地域のお店への取材・記事制作。</p>
-          </div>
-          <span>01</span>
-        </div>
-        <div class="activity-row">
-          <div>
-            <h3>LION</h3>
-            <p>ボードゲーム・TRPGサークル。代表としてイベントの企画や運営に取り組む。</p>
-          </div>
-          <span>02</span>
-        </div>
-      </div>
-    </section>
-  </main>
+</main>
 
-  <footer class="footer">
-    <a class="footer-logo" href="#">HH<span>.</span></a>
-    <p>考えたことを、コードで形にする。</p>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span class="footer-logo">herprolog</span>
     <a href="https://github.com/herprolog" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-    <small>© 2026 Hiroto Hotta</small>
-  </footer>
+  </div>
+  <p class="copyright">© 2026 herprolog</p>
+</footer>
 
 </body>
 </html>
