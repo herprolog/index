@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>制作物・活動紹介</title>
+  <meta name="description" content="学習教材、開発ツール、ゲーム、プログラミング、学生活動の記録。">
+  <title>制作物・活動 | herprolog</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <header class="site-header">
-    <div class="container">
-      <h1>制作物・活動紹介</h1>
-      <p>これまでに取り組んできた学習・開発・活動の記録です。</p>
 
-      <nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="#">herprolog<span>.</span></a>
+
+      <nav class="header-nav" aria-label="カテゴリ">
         <a href="#learning">学習教材</a>
         <a href="#tools">開発ツール</a>
         <a href="#games">ゲーム</a>
@@ -25,13 +26,27 @@
 
   <main class="container">
 
+    <div class="page-heading">
+      <p class="page-eyebrow">INDEX</p>
+      <h1>制作物・活動</h1>
+      <p>学習、開発、ゲーム制作、学生団体での活動など。</p>
+    </div>
+
     <!-- 学習教材 -->
-    <section id="learning">
-      <h2>学習教材</h2>
+    <section class="content-section" id="learning">
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <div>
+          <h2>学習教材</h2>
+        </div>
+      </div>
 
-      <div class="item-list">
+      <div class="item-grid">
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">ALGORITHM</span>
+          </div>
           <h3>アルゴリズム学習</h3>
           <p>
             アルゴリズムやデータ構造について、具体例や図を交えながら解説する学習資料です。
@@ -43,11 +58,14 @@
             <span>C言語</span>
           </div>
           <div class="item-links">
-            <a href="https://herprolog.github.io/algorithm-learning/">サイトを見る</a>
+            <a href="https://herprolog.github.io/algorithm-learning/">サイトを見る <span>↗</span></a>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">WEB DEVELOPMENT</span>
+          </div>
           <h3>Webサイト制作入門</h3>
           <p>
             HTML・CSS・JavaScriptを使ったWebサイト制作の入門教材です。
@@ -59,11 +77,14 @@
             <span>JavaScript</span>
           </div>
           <div class="item-links">
-            <a href="https://herprolog.github.io/Website-biginner-textbook/">サイトを見る</a>
+            <a href="https://herprolog.github.io/Website-biginner-textbook/">サイトを見る <span>↗</span></a>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">PROGRAMMING</span>
+          </div>
           <h3>プログラミング言語入門</h3>
           <p>
             プログラミング言語とは何か、どのようにプログラムが動作するのかを解説する教材です。
@@ -75,11 +96,14 @@
             <span>アセンブリ</span>
           </div>
           <div class="item-links">
-            <a href="https://herprolog.github.io/ProgrammingLanguage/">サイトを見る</a>
+            <a href="https://herprolog.github.io/ProgrammingLanguage/">サイトを見る <span>↗</span></a>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">COMPILER</span>
+          </div>
           <h3>コンパイラの仕組み</h3>
           <p>
             コンパイラの役割や歴史、プログラムが機械語へ変換されるまでの流れを解説する教材です。
@@ -91,7 +115,7 @@
             <span>構文解析</span>
           </div>
           <div class="item-links">
-            <a href="https://herprolog.github.io/Compiler-basic-study/">サイトを見る</a>
+            <a href="https://herprolog.github.io/Compiler-basic-study/">サイトを見る <span>↗</span></a>
           </div>
         </article>
 
@@ -99,12 +123,20 @@
     </section>
 
     <!-- 開発ツール -->
-    <section id="tools">
-      <h2>開発ツール</h2>
+    <section class="content-section" id="tools">
+      <div class="section-heading">
+        <span class="section-number">02</span>
+        <div>
+          <h2>開発ツール</h2>
+        </div>
+      </div>
 
-      <div class="item-list">
+      <div class="item-grid">
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">WEB TOOLS</span>
+          </div>
           <h3>雑務ツール集</h3>
           <p>
             チーム分けなど、日常的な作業を効率化するための小さなツールをまとめています。
@@ -116,11 +148,14 @@
             <span>業務効率化</span>
           </div>
           <div class="item-links">
-            <a href="https://herprolog.github.io/utility-tools/">サイトを見る</a>
+            <a href="https://herprolog.github.io/utility-tools/">サイトを見る <span>↗</span></a>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">AUTOMATION</span>
+          </div>
           <h3>Windows Update Discord通知</h3>
           <p>
             Windows Updateに関する更新情報を確認し、Discordへ通知するプログラムです。
@@ -132,11 +167,14 @@
             <span>自動化</span>
           </div>
           <div class="item-links">
-            <a href="https://github.com/herprolog/windowsUpdateNotifierToDiscord" target="_blank" rel="noopener noreferrer">GitHubで見る</a>
+            <a href="https://github.com/herprolog/windowsUpdateNotifierToDiscord" target="_blank" rel="noopener noreferrer">GitHubで見る <span>↗</span></a>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">TRPG TOOL</span>
+          </div>
           <h3>ログ・ホライズンTRPG駒出力ツール</h3>
           <p>
             ログ・ホライズンTRPGの公式キャラクターポータルからキャラクター情報を取得し、
@@ -149,7 +187,7 @@
             <span>TRPG</span>
           </div>
           <div class="item-links">
-            <a href="https://github.com/herprolog/LHTRPGOutput" target="_blank" rel="noopener noreferrer">GitHubで見る</a>
+            <a href="https://github.com/herprolog/LHTRPGOutput" target="_blank" rel="noopener noreferrer">GitHubで見る <span>↗</span></a>
           </div>
         </article>
 
@@ -157,12 +195,20 @@
     </section>
 
     <!-- ゲーム -->
-    <section id="games">
-      <h2>ゲーム</h2>
+    <section class="content-section" id="games">
+      <div class="section-heading">
+        <span class="section-number">03</span>
+        <div>
+          <h2>ゲーム</h2>
+        </div>
+      </div>
 
-      <div class="item-list">
+      <div class="item-grid">
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">SIMULATION</span>
+          </div>
           <h3>列車ダイヤ運行ゲーム</h3>
           <p>
             列車の運行ダイヤを考えながら遊ぶシミュレーションゲームです。
@@ -174,11 +220,14 @@
             <span>ゲーム制作</span>
           </div>
           <div class="item-links">
-            <a href="https://herprolog.github.io/trainTimetableGame/">ゲームを遊ぶ</a>
+            <a href="https://herprolog.github.io/trainTimetableGame/">ゲームを遊ぶ <span>↗</span></a>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">PUZZLE</span>
+          </div>
           <h3>2048</h3>
           <p>
             数字の書かれたタイルをスライドさせ、同じ数字を合成して大きな数字を目指すパズルゲームです。
@@ -188,11 +237,14 @@
             <span>パズル</span>
           </div>
           <div class="item-links">
-            <a href="https://herprolog.github.io/2048/">ゲームを遊ぶ</a>
+            <a href="https://herprolog.github.io/2048/">ゲームを遊ぶ <span>↗</span></a>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">GAME</span>
+          </div>
           <h3>Color Frontier</h3>
           <p>
             色をテーマにしたゲームです。
@@ -203,11 +255,14 @@
             <span>JavaScript</span>
           </div>
           <div class="item-links">
-            <a href="https://herprolog.github.io/ColorFrontier/">ゲームを遊ぶ</a>
+            <a href="https://herprolog.github.io/ColorFrontier/">ゲームを遊ぶ <span>↗</span></a>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">UNITY</span>
+          </div>
           <h3>居眠り先生の眼鏡を叩き割れ！</h3>
           <p>
             Unityroomで公開しているゲームです。
@@ -217,7 +272,7 @@
             <span>ゲーム制作</span>
           </div>
           <div class="item-links">
-            <a href="https://unityroom.com/games/destroyteacherglasses/">ゲームを遊ぶ</a>
+            <a href="https://unityroom.com/games/destroyteacherglasses/">ゲームを遊ぶ <span>↗</span></a>
           </div>
         </article>
 
@@ -225,12 +280,20 @@
     </section>
 
     <!-- プログラミング -->
-    <section id="programming">
-      <h2>プログラミング</h2>
+    <section class="content-section" id="programming">
+      <div class="section-heading">
+        <span class="section-number">04</span>
+        <div>
+          <h2>プログラミング</h2>
+        </div>
+      </div>
 
-      <div class="item-list">
+      <div class="item-grid">
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">C / COMPILER</span>
+          </div>
           <h3>9cc - Cコンパイラの実装学習</h3>
           <p>
             「低レイヤを知りたい人のためのCコンパイラ作成入門」を参考に、
@@ -246,8 +309,8 @@
             <span>アセンブリ</span>
           </div>
           <div class="item-links">
-            <a href="https://www.sigbus.info/compilerbook" target="_blank" rel="noopener noreferrer">参考教材を見る</a>
-            <a href="https://github.com/herprolog/9cc" target="_blank" rel="noopener noreferrer">GitHubで見る</a>
+            <a href="https://www.sigbus.info/compilerbook" target="_blank" rel="noopener noreferrer">参考教材 <span>↗</span></a>
+            <a href="https://github.com/herprolog/9cc" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
           </div>
         </article>
 
@@ -255,12 +318,20 @@
     </section>
 
     <!-- 学生活動 -->
-    <section id="activities">
-      <h2>学生活動</h2>
+    <section class="content-section" id="activities">
+      <div class="section-heading">
+        <span class="section-number">05</span>
+        <div>
+          <h2>学生活動</h2>
+        </div>
+      </div>
 
-      <div class="item-list">
+      <div class="item-grid">
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">STUDENT GROUP</span>
+          </div>
           <h3>Kumarism</h3>
           <p>
             熊本大学の学生を中心とした学生団体です。
@@ -274,25 +345,27 @@
             <span>取材</span>
           </div>
           <div class="item-links">
-            <a href="https://kumarism.jp/" target="_blank" rel="noopener noreferrer">Kumarism公式サイト</a>
-            <a href="https://kumarism.jp/profile/" target="_blank" rel="noopener noreferrer">団体紹介</a>
+            <a href="https://kumarism.jp/" target="_blank" rel="noopener noreferrer">公式サイト <span>↗</span></a>
+            <a href="https://kumarism.jp/profile/" target="_blank" rel="noopener noreferrer">団体紹介 <span>↗</span></a>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item-card">
+          <div class="item-card-top">
+            <span class="item-type">ARTICLE</span>
+          </div>
           <h3>イマドキヒマドキ</h3>
           <p>
-            熊本の魅力を熊本大学の学生が紹介する企画です。
-            観光スポットや飲食店などを実際に訪れて取材し、記事を制作・発信しています。
-            地域の魅力を学生ならではの視点から紹介しています。
+            「くまにち すぱいす」で掲載されている、熊大生による連載企画です。
+            Kumarismのメンバーが、大学生ならではの視点でさまざまなモノやコトを紹介しています。
           </p>
           <div class="item-tags">
             <span>記事制作</span>
-            <span>地域取材</span>
-            <span>熊本の魅力発信</span>
+            <span>情報発信</span>
+            <span>学生企画</span>
           </div>
           <div class="item-links">
-            <a href="https://kumarism.jp/" target="_blank" rel="noopener noreferrer">イマドキヒマドキの記事を見る</a>
+            <a href="https://spice.kumanichi.com/tag/%E3%82%A4%E3%83%9E%E3%83%89%E3%82%AD%E3%83%92%E3%83%9E%E3%83%89%E3%82%AD/" target="_blank" rel="noopener noreferrer">記事一覧を見る <span>↗</span></a>
           </div>
         </article>
 
@@ -302,8 +375,9 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>制作物・活動紹介</p>
+    <div class="footer-inner">
+      <a class="footer-logo" href="#">herprolog.</a>
+      <a class="back-to-top" href="#">ページ上部へ ↑</a>
     </div>
   </footer>
 
