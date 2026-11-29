@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="herprologが制作・公開している学習教材、Webツール、ゲームなどを紹介しています。">
-  <title>herprolog | 制作物一覧</title>
+  <meta name="description" content="herprologが制作したプログラム、学習教材、Webツール、ゲームや学生団体での活動を紹介しています。">
+  <title>herprolog | 制作物・活動一覧</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,9 +16,10 @@
 
     <nav class="header-nav">
       <a href="#learning">学習教材</a>
-      <a href="#tools">雑務ツール</a>
+      <a href="#tools">開発ツール</a>
       <a href="#games">ゲーム</a>
-      <a href="#kumarism">Kumarism</a>
+      <a href="#development">プログラミング</a>
+      <a href="#activities">学生活動</a>
     </nav>
   </div>
 </header>
@@ -26,24 +27,25 @@
 <main class="container">
 
   <div class="page-heading">
-    <h1>制作物一覧</h1>
-    <p>学習教材、Webツール、ゲームなど、これまでに制作したものを紹介しています。</p>
+    <h1>制作物・活動一覧</h1>
+    <p>
+      プログラミングによる制作物や学習教材、学生団体での活動などを紹介しています。
+    </p>
   </div>
 
 
-  <!-- 学習教材 -->
+  <!-- 01 学習教材 -->
   <section class="content-section" id="learning">
     <div class="section-heading">
       <span class="section-number">01</span>
       <div>
         <h2>学習教材</h2>
-        <p>プログラミングやコンピュータの仕組み、アルゴリズムなどを解説する教材です。</p>
+        <p>プログラミングやコンピュータ、アルゴリズムについて学ぶための教材です。</p>
       </div>
     </div>
 
     <div class="item-grid">
 
-      <!-- アルゴリズム学習 -->
       <article class="item-card">
         <span class="item-type">アルゴリズム・データ構造</span>
         <h3>アルゴリズム学習</h3>
@@ -64,7 +66,6 @@
         </div>
       </article>
 
-      <!-- Webサイト制作 -->
       <article class="item-card">
         <span class="item-type">プログラミング入門</span>
         <h3>Webサイト制作入門</h3>
@@ -86,13 +87,13 @@
         </div>
       </article>
 
-      <!-- プログラミング言語 -->
       <article class="item-card">
         <span class="item-type">コンピュータ・プログラミング基礎</span>
         <h3>プログラミング言語入門</h3>
         <p>
           プログラミング言語とは何か、どのように発展してきたのかを解説しています。
-          主要な言語の特徴や分類、コンピュータがプログラムを実行する仕組みについて学べます。
+          言語の特徴や分類、機械語・アセンブリなど、
+          コンピュータがプログラムを実行する仕組みについて学べます。
         </p>
         <div class="item-tags">
           <span>言語の歴史</span>
@@ -107,7 +108,6 @@
         </div>
       </article>
 
-      <!-- コンパイラ -->
       <article class="item-card">
         <span class="item-type">コンピュータ・プログラミング基礎</span>
         <h3>コンパイラの仕組み</h3>
@@ -121,7 +121,6 @@
           <span>字句解析</span>
           <span>構文解析</span>
           <span>コード生成</span>
-          <span>セルフホスティング</span>
         </div>
         <div class="item-links">
           <a href="https://herprolog.github.io/Compiler-basic-study/" target="_blank" rel="noopener noreferrer">
@@ -134,13 +133,13 @@
   </section>
 
 
-  <!-- 雑務ツール -->
+  <!-- 02 開発ツール -->
   <section class="content-section" id="tools">
     <div class="section-heading">
       <span class="section-number">02</span>
       <div>
-        <h2>雑務ツール</h2>
-        <p>グループ活動などで使える、作業補助用のツールです。</p>
+        <h2>開発ツール</h2>
+        <p>日常の作業や趣味の活動を便利にするために制作したツールです。</p>
       </div>
     </div>
 
@@ -165,11 +164,43 @@
         </div>
       </article>
 
+      <article class="item-card">
+        <span class="item-type">Windows・自動化</span>
+        <h3>Windows Update Discord通知</h3>
+        <p>
+          Windows Updateに関する更新情報を確認し、
+          Discordへ通知するプログラムです。
+          更新情報の確認を自動化し、通知によって状況を把握できるようにしています。
+        </p>
+        <div class="item-tags">
+          <span>Python</span>
+          <span>Discord</span>
+          <span>自動化</span>
+          <span>GitHub Actions</span>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <span class="item-type">TRPG・データ変換</span>
+        <h3>ログ・ホライズンTRPG駒出力ツール</h3>
+        <p>
+          ログ・ホライズンTRPGの公式キャラクターポータルから
+          キャラクター情報を取得し、ココフォリアで利用できる
+          駒データ形式のJSONを出力するツールです。
+        </p>
+        <div class="item-tags">
+          <span>Google Apps Script</span>
+          <span>JavaScript</span>
+          <span>JSON</span>
+          <span>TRPG</span>
+        </div>
+      </article>
+
     </div>
   </section>
 
 
-  <!-- ゲーム -->
+  <!-- 03 ゲーム -->
   <section class="content-section" id="games">
     <div class="section-heading">
       <span class="section-number">03</span>
@@ -190,6 +221,7 @@
         <div class="item-tags">
           <span>鉄道</span>
           <span>運行管理</span>
+          <span>シミュレーション</span>
         </div>
         <div class="item-links">
           <a href="https://herprolog.github.io/trainTimetableGame/" target="_blank" rel="noopener noreferrer">
@@ -241,6 +273,7 @@
         <div class="item-tags">
           <span>アクション</span>
           <span>バカゲー</span>
+          <span>Unity</span>
         </div>
         <div class="item-links">
           <a href="https://unityroom.com/games/destroyteacherglasses/" target="_blank" rel="noopener noreferrer">
@@ -253,34 +286,71 @@
   </section>
 
 
-  <!-- Kumarism -->
-  <section class="content-section" id="kumarism">
+  <!-- 04 プログラミング -->
+  <section class="content-section" id="development">
     <div class="section-heading">
       <span class="section-number">04</span>
       <div>
-        <h2>Kumarism</h2>
-        <p>熊本の魅力を発信する学生団体の活動です。</p>
+        <h2>プログラミング</h2>
+        <p>プログラミング言語やコンピュータの内部処理に関する開発です。</p>
       </div>
     </div>
 
     <div class="item-grid">
 
       <article class="item-card">
-        <span class="item-type">学生団体</span>
-        <h3>Kumarism</h3>
+        <span class="item-type">コンパイラ開発・C言語</span>
+        <h3>9cc - 自作Cコンパイラ</h3>
         <p>
-          熊本県内の飲食店や観光地などを学生が取材し、
-          記事を通じて熊本の魅力を発信しています。
+          C言語を用いて、独自のコンパイラを開発しています。
+          字句解析や構文解析、抽象構文木の生成、アセンブリコードの生成など、
+          コンパイラの内部処理を実装しながら、プログラミング言語が
+          実行される仕組みを学んでいます。
+        </p>
+        <div class="item-tags">
+          <span>C言語</span>
+          <span>コンパイラ</span>
+          <span>字句解析</span>
+          <span>構文解析</span>
+          <span>アセンブリ</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- 05 学生活動 -->
+  <section class="content-section" id="activities">
+    <div class="section-heading">
+      <span class="section-number">05</span>
+      <div>
+        <h2>学生活動</h2>
+        <p>大学で参加・運営している団体や、地域に関わる活動です。</p>
+      </div>
+    </div>
+
+    <div class="item-grid">
+
+      <article class="item-card">
+        <span class="item-type">熊本大学・地域情報発信</span>
+        <h3>イマドキヒマドキ</h3>
+        <p>
+          熊本大学の学生による活動「Kumarism」の一環として、
+          熊本の観光スポットや飲食店などを学生が取材し、
+          記事を通じて地域の魅力を発信しています。
+          企画から取材、記事制作、Webサイトでの情報発信まで取り組んでいます。
         </p>
         <div class="item-tags">
           <span>熊本</span>
+          <span>地域情報発信</span>
           <span>取材</span>
           <span>記事制作</span>
           <span>Web運営</span>
         </div>
         <div class="item-links">
           <a href="https://kumarism.jp/" target="_blank" rel="noopener noreferrer">
-            サイトを見る ↗
+            Kumarismを見る ↗
           </a>
           <a href="https://kumarism.jp/profile/" target="_blank" rel="noopener noreferrer">
             活動紹介 ↗
