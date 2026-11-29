@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="herprologが制作・公開している学習教材、ツール、ゲームなどの一覧です。">
+  <meta name="description" content="herprologが制作・公開している学習教材、Webツール、ゲームなどを紹介しています。">
   <title>herprolog | 制作物一覧</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,7 +15,7 @@
     <a class="site-logo" href="./">herprolog</a>
 
     <nav class="header-nav">
-      <a href="#learning">学習系</a>
+      <a href="#learning">学習教材</a>
       <a href="#tools">雑務ツール</a>
       <a href="#games">ゲーム</a>
       <a href="#kumarism">Kumarism</a>
@@ -26,49 +27,53 @@
 
   <div class="page-heading">
     <h1>制作物一覧</h1>
-    <p>制作したWebサイト、学習教材、ツール、ゲームなどを掲載しています。</p>
+    <p>学習教材、Webツール、ゲームなど、これまでに制作したものを紹介しています。</p>
   </div>
 
 
-  <!-- 学習系 -->
+  <!-- 学習教材 -->
   <section class="content-section" id="learning">
     <div class="section-heading">
       <span class="section-number">01</span>
       <div>
-        <h2>学習系</h2>
-        <p>プログラミングやアルゴリズムなどを学ぶための教材です。</p>
+        <h2>学習教材</h2>
+        <p>プログラミングやコンピュータの仕組み、アルゴリズムなどを解説する教材です。</p>
       </div>
     </div>
 
     <div class="item-grid">
 
+      <!-- アルゴリズム学習 -->
       <article class="item-card">
-        <span class="item-type">アルゴリズム</span>
+        <span class="item-type">アルゴリズム・データ構造</span>
         <h3>アルゴリズム学習</h3>
         <p>
-          アルゴリズムや計算問題について、考え方や実装方法を解説しています。
-          ナップサック問題、最大二部マッチング問題などを扱っています。
+          さまざまなアルゴリズムや計算問題について、
+          問題の考え方から具体的な解法、プログラムによる実装まで解説しています。
         </p>
         <div class="item-tags">
-          <span>探索・ソート</span>
+          <span>ナップサック問題</span>
+          <span>最大二部マッチング</span>
           <span>動的計画法</span>
           <span>グラフ理論</span>
         </div>
         <div class="item-links">
           <a href="https://herprolog.github.io/algorithm-learning/" target="_blank" rel="noopener noreferrer">
-            サイトを見る ↗
+            教材を見る ↗
           </a>
         </div>
       </article>
 
+      <!-- Webサイト制作 -->
       <article class="item-card">
-        <span class="item-type">Webサイト制作</span>
+        <span class="item-type">プログラミング入門</span>
         <h3>Webサイト制作入門</h3>
         <p>
-          プログラミング未経験者を対象に、Webサイト制作の基本から公開までを
-          段階的に学ぶための教材です。
+          プログラミング未経験者を対象に、パソコンの基本操作から
+          HTML・CSS・JavaScriptを使ったWebサイト制作、公開までを段階的に学べる教材です。
         </p>
         <div class="item-tags">
+          <span>初心者向け</span>
           <span>HTML</span>
           <span>CSS</span>
           <span>JavaScript</span>
@@ -76,7 +81,51 @@
         </div>
         <div class="item-links">
           <a href="https://herprolog.github.io/Website-biginner-textbook/" target="_blank" rel="noopener noreferrer">
-            サイトを見る ↗
+            教材を見る ↗
+          </a>
+        </div>
+      </article>
+
+      <!-- プログラミング言語 -->
+      <article class="item-card">
+        <span class="item-type">コンピュータ・プログラミング基礎</span>
+        <h3>プログラミング言語入門</h3>
+        <p>
+          プログラミング言語とは何か、どのように発展してきたのかを解説しています。
+          主要な言語の特徴や分類、コンピュータがプログラムを実行する仕組みについて学べます。
+        </p>
+        <div class="item-tags">
+          <span>言語の歴史</span>
+          <span>言語の分類</span>
+          <span>機械語</span>
+          <span>アセンブリ</span>
+        </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/ProgrammingLanguage/" target="_blank" rel="noopener noreferrer">
+            教材を見る ↗
+          </a>
+        </div>
+      </article>
+
+      <!-- コンパイラ -->
+      <article class="item-card">
+        <span class="item-type">コンピュータ・プログラミング基礎</span>
+        <h3>コンパイラの仕組み</h3>
+        <p>
+          プログラムを機械語などに変換するコンパイラについて、
+          字句解析・構文解析・コード生成などの内部処理から、
+          コンパイラの歴史やセルフホスティングまで解説しています。
+        </p>
+        <div class="item-tags">
+          <span>コンパイル</span>
+          <span>字句解析</span>
+          <span>構文解析</span>
+          <span>コード生成</span>
+          <span>セルフホスティング</span>
+        </div>
+        <div class="item-links">
+          <a href="https://herprolog.github.io/Compiler-basic-study/" target="_blank" rel="noopener noreferrer">
+            教材を見る ↗
           </a>
         </div>
       </article>
@@ -111,7 +160,7 @@
         </div>
         <div class="item-links">
           <a href="https://herprolog.github.io/utility-tools/" target="_blank" rel="noopener noreferrer">
-            サイトを見る ↗
+            ツールを見る ↗
           </a>
         </div>
       </article>
@@ -126,7 +175,7 @@
       <span class="section-number">03</span>
       <div>
         <h2>ゲーム</h2>
-        <p>制作したゲームです。</p>
+        <p>企画・制作したゲームです。</p>
       </div>
     </div>
 
