@@ -1,60 +1,161 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ポートフォリオ</title>
-    <style>
-        body { font-family: sans-serif; text-align: left; padding: 50px; background-color: #f4f7f6; }
-        .container { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); display: inline-block; }
-    </style>
+    <meta name="description" content="制作したプログラム、学習教材、ゲーム、便利ツールをまとめたポータルサイトです。">
+    <title>Herprolog | Portfolio & Projects</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="site-header">
+        <a href="./index.html" class="logo">Herprolog</a>
+        <nav>
+            <a href="#projects">Projects</a>
+            <a href="#tools">Tools</a>
+            <a href="#activities">Activities</a>
+        </nav>
+    </header>
 
-    <div><h1>リンク集</h1></div>
-    <div>
-        <h3>雑務ツール</h3>
-        <ul>
-            <li><a href="https://herprolog.github.io/randomsort/">ランダムな並び替え</a></li>
-            <li><a href="https://herprolog.github.io/splitrandom/">チーム分け</a></li>
-            <li><a href="https://herprolog.github.io/splitrandomex/">高度なチーム分け</a></li>
-        </ul>
-    </div>
-    <div>
-        <h3>ゲーム</h3>
-        <ul>
-            <li><a href="https://herprolog.github.io/2048/">2048みたいなゲーム</a></li>
-            <li><a href="https://unityroom.com/games/destroyteacherglasses/">居眠り先生の眼鏡を叩き割れ！</a></li>
-            <li><a href="https://herprolog.github.io/trainTimetableGame/">列車ダイヤ調整ゲーム</a></li>
-        </ul>
-    </div>
-    <div>
-        <h3>TRPGツール</h3>
-        <ul>
-            <li><a href="https://script.google.com/macros/s/AKfycbzJSsRsPGn6lrMRwL1QslWwf1COyOa-5CH4aNHWBIR1ICeeE44VnrM5vzPUdJI-HK50/exec">ログホラキャラ駒作成ツール</a></li>
-        </ul>
-    </div>
-    <div>
-        <h3>Kumarism</h3>
-        <ul>
-            <li><a href="https://kumarism.jp/">Kumarismホームページ</a></li>
-            <li><a href="https://spice.kumanichi.com/category/serialization/imadoki/">イマドキヒマドキ</a></li>
-        </ul>
-    </div>
-    <div>
-        <h3>アルゴリズム学習ツール</h3>
-        <ul>
-            <li><a href="https://herprolog.github.io/Explanation-of-the-Knapsack-Problem/">ナップサック問題</a></li>
-            <li><a href="https://herprolog.github.io/Maximum-Bipartite-Matching/">最大二部マッチング問題</a></li>
-            <li><a href="https://herprolog.github.io/N-gram-model-study/">N-gram</a></li>
-        </ul>
-    </div>
-    <div>
-        <h3>Webサイト開発学習ツール</h3>
-        <ul>
-            <li><a href="https://herprolog.github.io/Website-biginner-textbook/">はじめてのWeb制作</a></li>
-        </ul>
-    </div>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">PORTFOLIO & PROJECTS</p>
+                <h1>作ったもの、<br>学んだこと。</h1>
+                <p>
+                    プログラミング、アルゴリズム、ゲーム制作など、
+                    これまでに制作したものや学習コンテンツをまとめています。
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section" id="projects">
+            <div class="section-title">
+                <p class="eyebrow">LEARNING</p>
+                <h2>学習コンテンツ</h2>
+                <p>プログラミングや情報技術について学べる教材です。</p>
+            </div>
+
+            <div class="card-grid">
+                <a class="project-card featured" href="https://herprolog.github.io/algorithm-learning/">
+                    <span class="card-label">ALGORITHM</span>
+                    <h3>アルゴリズム学習</h3>
+                    <p>
+                        動的計画法、グラフアルゴリズム、自然言語処理など、
+                        アルゴリズムを操作しながら学べる教材集です。
+                    </p>
+                    <span class="card-arrow">教材を見る →</span>
+                </a>
+
+                <a class="project-card" href="https://herprolog.github.io/Website-biginner-textbook/">
+                    <span class="card-label">WEB DEVELOPMENT</span>
+                    <h3>はじめてのWeb制作</h3>
+                    <p>
+                        HTMLやCSSなど、Webサイト制作の基礎を学ぶための教材です。
+                    </p>
+                    <span class="card-arrow">教材を見る →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="content-section" id="tools">
+            <div class="section-title">
+                <p class="eyebrow">TOOLS</p>
+                <h2>便利ツール</h2>
+                <p>日常や活動の中で使う小さなツールです。</p>
+            </div>
+
+            <div class="card-grid">
+                <a class="project-card" href="https://herprolog.github.io/randomsort/">
+                    <span class="card-label">UTILITY</span>
+                    <h3>ランダムな並び替え</h3>
+                    <p>入力した項目をランダムな順番に並び替えます。</p>
+                    <span class="card-arrow">ツールを使う →</span>
+                </a>
+
+                <a class="project-card" href="https://herprolog.github.io/splitrandom/">
+                    <span class="card-label">UTILITY</span>
+                    <h3>チーム分け</h3>
+                    <p>参加者をランダムにチーム分けするツールです。</p>
+                    <span class="card-arrow">ツールを使う →</span>
+                </a>
+
+                <a class="project-card" href="https://herprolog.github.io/splitrandomex/">
+                    <span class="card-label">UTILITY</span>
+                    <h3>高度なチーム分け</h3>
+                    <p>より細かな条件を考慮してチーム分けを行います。</p>
+                    <span class="card-arrow">ツールを使う →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="content-section" id="games">
+            <div class="section-title">
+                <p class="eyebrow">GAMES</p>
+                <h2>ゲーム</h2>
+                <p>制作したゲームや試作品です。</p>
+            </div>
+
+            <div class="card-grid">
+                <a class="project-card" href="https://herprolog.github.io/2048/">
+                    <span class="card-label">GAME</span>
+                    <h3>2048みたいなゲーム</h3>
+                    <p>数字を組み合わせていくパズルゲームです。</p>
+                    <span class="card-arrow">ゲームを遊ぶ →</span>
+                </a>
+
+                <a class="project-card" href="https://herprolog.github.io/trainTimetableGame/">
+                    <span class="card-label">GAME</span>
+                    <h3>列車ダイヤ調整ゲーム</h3>
+                    <p>列車の運行ダイヤを調整するゲームです。</p>
+                    <span class="card-arrow">ゲームを遊ぶ →</span>
+                </a>
+
+                <a class="project-card" href="https://unityroom.com/games/destroyteacherglasses/">
+                    <span class="card-label">UNITY</span>
+                    <h3>居眠り先生の眼鏡を叩き割れ！</h3>
+                    <p>Unityで制作したゲームです。</p>
+                    <span class="card-arrow">ゲームを遊ぶ →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="content-section" id="activities">
+            <div class="section-title">
+                <p class="eyebrow">ACTIVITIES</p>
+                <h2>活動・その他</h2>
+                <p>参加している活動や関連サイトです。</p>
+            </div>
+
+            <div class="card-grid">
+                <a class="project-card" href="https://script.google.com/macros/s/AKfycbzJSsRsPGn6lrMRwL1QslWwf1COyOa-5CH4aNHWBIR1ICeeE44VnrM5vzPUdJI-HK50/exec">
+                    <span class="card-label">TRPG TOOL</span>
+                    <h3>ログホラキャラ駒作成ツール</h3>
+                    <p>ログ・ホライズンTRPG用のキャラクター駒作成ツールです。</p>
+                    <span class="card-arrow">ツールを開く →</span>
+                </a>
+
+                <a class="project-card" href="https://kumarism.jp/">
+                    <span class="card-label">ACTIVITY</span>
+                    <h3>Kumarism</h3>
+                    <p>熊本大学の学生による、熊本の魅力を発信する活動です。</p>
+                    <span class="card-arrow">サイトを見る →</span>
+                </a>
+
+                <a class="project-card" href="https://spice.kumanichi.com/category/serialization/imadoki/">
+                    <span class="card-label">ARTICLE</span>
+                    <h3>イマドキヒマドキ</h3>
+                    <p>熊本の魅力を紹介する記事です。</p>
+                    <span class="card-arrow">記事を見る →</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Herprolog</p>
+        <a href="https://github.com/herprolog">GitHub</a>
+    </footer>
 </body>
 </html>
